@@ -13,7 +13,7 @@ Sou um profissional movido pela curiosidade técnica, conectando o universo da M
 
 * **Linguagens & Backend:** Python, Flask,  Django (e aprendendo PHP)
 * **Dados & IA:** Análise Estatística, RAG (Retrieval-Augmented Generation), LangChain, Integração de Modelos de IA Locais
-* **Sistema & Infraestrutura:** Linux (Arch, Debian, WSL)
+* **Sistema & Infraestrutura:** Linux (Arch e Ubuntu) e MacOS
 * **Editor de Código:** Vim (o clássico, configurado sob medida 🚀)
 * **Cultura Maker:** Impressão 3D, Modelagem 3D com FreeCAD, Projetos com Hardware
 
